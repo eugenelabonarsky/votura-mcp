@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.eugenelabonarsky/votura-tours",
+  "title": "Votura Tours",
+  "description": "Search AI-powered audio tours and points of interest by city. Walking, cycling, and driving tours.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/eugenelabonarsky/votura-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.votura.app/functions/v1/app_a0630e492b_mcp"
+    }
+  ]
+}
