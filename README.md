@@ -135,5 +135,5 @@ smithery mcp add eugene-labonarsky/votura-app
 [Votura](https://votura.app) is an AI-powered audio tour app for iOS, Android, and web. It generates custom narrated tours for any city in the world — walking, cycling, or driving — with turn-by-turn navigation and rich audio stories at every stop.
 
 - [votura.app](https://votura.app)
-- [App Store](https://apps.apple.com/app/votura/id6743587041)
+- [App Store](https://apps.apple.com/app/votura-audio-travel-guide/id6752535942)
 - [Google Play](https://play.google.com/store/apps/details?id=app.votura)
